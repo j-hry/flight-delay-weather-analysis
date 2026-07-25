@@ -1,0 +1,9 @@
+# Raw flight data: see datasets/README.md for download instructions
+datasets/flights_2024_*.csv
+
+# Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
